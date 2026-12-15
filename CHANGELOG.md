@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.2](https://github.com/City-of-Helsinki/tirehtoori/compare/tirehtoori-v0.3.1...tirehtoori-v0.3.2) (2026-12-15)
+
+
+### Dependencies
+
+* Bump django from 5.2.17 to 5.2.20 ([7041665](https://github.com/City-of-Helsinki/tirehtoori/commit/7041665e6c7503a9281e50e853c8db77d6f2ab64))
+
 ## [0.3.1](https://github.com/City-of-Helsinki/tirehtoori/compare/tirehtoori-v0.3.0...tirehtoori-v0.3.1) (2026-10-26)
 
 
