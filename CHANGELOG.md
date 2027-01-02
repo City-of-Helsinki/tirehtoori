@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.3](https://github.com/City-of-Helsinki/tirehtoori/compare/tirehtoori-v0.3.2...tirehtoori-v0.3.3) (2027-01-02)
+
+
+### Dependencies
+
+* Bump sqlparse from 0.6.0 to 0.6.1 ([44dc55e](https://github.com/City-of-Helsinki/tirehtoori/commit/44dc55ec7359cb5c2d7688915d347bbde365b182))
+
 ## [0.3.2](https://github.com/City-of-Helsinki/tirehtoori/compare/tirehtoori-v0.3.1...tirehtoori-v0.3.2) (2026-12-15)
 
 
